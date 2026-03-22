@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Today's Topper | Class Toppers</title>
+        <style>
+            * {
+                box-sizing: border-box;
+                font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            }
+        
+            body {
+                align-items: center;
+                justify-content: center;
+                background: #f3f4f6;
+            }
+        
+            h1 {
+                text-align: center;
+                font-weight: bolder;
+                color: #46a314;
+            }
+        
+            h2 {
+                margin: 0 0 4px;
+                font-size: 24px;
+                color: #111827;
+            }
+        
+            label {
+                display: block;
+                margin-bottom: 5px;
+                font-size: 14px;
+                font-size: 14px;
+                color: #374151;
+            }
+        
+            input[type="text"],
+            input[type="number"],
+            input[type="date"] {
+                width: 100%;
+                padding: 8px 10px;
+                border-radius: 8px;
+                border: 1px solid #d1d5db;
+            }
+        
+            input[type="text"]:focus,
+            input[type="number"]:focus,
+            input[type="date"]:focus {
+                outline: none;
+                border-color: #54d310;
+            }
+        
+            .btn-primary {
+                border: none;
+                border-radius: 10px;
+                padding: 9px 18px;
+                font-size: 14px;
+                font-weight: 500;
+                background: #54d310;
+                color: #ffffff;
+                cursor: pointer;
+                transition-duration: 0.3s;
+            }
+        
+            .btn-primary:hover {
+                background: #4cbf0e;
+                transition-duration: 0.3s;
+            }
+        
+            .link-btn {
+                border: none;
+                border-radius: 10px;
+                padding: 9px 18px;
+                font-size: 14px;
+                font-weight: 500;
+                text-decoration: none;
+                font-size: 13px;
+                background: #dfdfdf;
+                color: #60d720;
+                cursor: pointer;
+                transition-duration: 0.3s;
+            }
+
+            .link-btn:hover {
+                color: #ffffff;
+                background: #60d720;
+                transition-duration: 0.3s;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Topper for {{ date }}</h1>
+
+        <h2>Name: {{ student.name }}</h2><br>
+        <h2>Marks: {{ student.marks }}</h2><br><br>
+
+        <form action="/templates/index.html" method="POST">
+            <button class="link-btn" type="submit">Go Back</button>
+        </form>
+    </body>
+</html>
