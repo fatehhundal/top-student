@@ -88,13 +88,13 @@
         <h1>Class Toppers</h1>
         <h2>Enter Student Details</h2>
 
-        <form method="POST">
+        <form action="/add" method="POST">
             <label>Name:</label>
             <input type="text" name="name" required><br><br>
             <label>Marks:</label>
             <input type="text" name="marks" required><br><br>
             <label>Date:</label>
-            <input type="date" name="date" required><br><br>
+            <input type="date" name="test_date" required><br><br>
             <button class="btn-primary" type="submit">Add Student</button>
         </form>
 
@@ -102,9 +102,9 @@
 
         <h2>Find Topper</h2>
 
-        <form action="/templates/toppers.html" method="POST">
+        <form action="toppers.html" method="POST">
             <label>Select Date:</label>
-            <input type="date" name="date" required><br><br>
+            <input type="date" name="test_date" required><br><br>
             <button class="link-btn" type="submit">Show Topper</button>
         </form>
     </body>
