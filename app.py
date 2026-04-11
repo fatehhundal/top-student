@@ -39,18 +39,20 @@ def add():
 
 @app.route('/toppers.html', methods=['POST'])
 def topper():
-    date = request.form['test_date']
+    result = None
+    if request.method == "POST":
+        date = request.form['test_date']
 
-    conn = sqlite3.connect("students.db")
-    cursor = conn.cursor()
-    cursor.execute("""
-                   SELECT name, marks FROM students
-                   WHERE test_date = ?
-                   ORDER BY marks DESC
-                   LIMIT 1
-                   """, (date,))
-    result = cursor.fetchone()
-    conn.close()
+        conn = sqlite3.connect("students.db")
+        cursor = conn.cursor()
+        cursor.execute("""
+                    SELECT name, marks FROM students
+                    WHERE test_date = ?
+                    ORDER BY marks DESC
+                    LIMIT 1
+                    """, (date,))
+        result = cursor.fetchone()
+        conn.close()
 
     return render_template("toppers.html", topper=result)
 
